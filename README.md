@@ -24,3 +24,10 @@ python audit.py principal.tsv complementaire.tsv --delimiter tab
 Pour un séparateur point-virgule, utiliser `--delimiter semicolon`. Les deux fichiers utilisent le même séparateur, un encodage UTF-8 et une colonne `id` sans alias. Les numéros du rapport indiquent la première ligne physique de chaque enregistrement. Les zéros initiaux des identifiants sont conservés.
 
 L’audit lit les fichiers en local et affiche le rapport JSON. Il vérifie uniquement la correspondance des identifiants et la structure des lignes. La colonne de rapprochement doit être `id` dans les deux exports. Le compteur de correspondances indique la présence exacte d’un identifiant, même si cet identifiant est signalé comme dupliqué. Vérifier les autres attributs et l’état des produits dans Merchant Center.
+
+
+## Demander un audit accompagné
+
+Forfait pilote proposé à **59 €** pour deux exports au format convenu. Le rapport indique les lignes à vérifier et l’action proposée pour chaque écart. Le périmètre et le délai sont confirmés à partir d’un petit échantillon anonymisé.
+
+Pour prendre contact, [ouvre une demande sur GitHub](https://github.com/achillou1501-spec/catalog-feed-audit/issues) en indiquant le type d’erreur, le format des exports et le nombre approximatif de lignes. Garde les exports et les identifiants réels hors du ticket public.
